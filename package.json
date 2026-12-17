@@ -1,7 +1,7 @@
 {
   "name": "@astra-lab-group/astra-dsh-memory",
   "description": "The Astra Harness memory plugin: MEMORY.md and USER.md as always-injected plain-text layers with a hard budget, plus the memory tool",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
